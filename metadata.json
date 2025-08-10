@@ -1,0 +1,9 @@
+{
+  "name": "本番用文唱堂印刷",
+  "description": "文唱堂印刷の営業活動、プロジェクト管理、稟議申請を一元管理するDX支援アプリケーションです。AIによる稟議要約機能などを搭載し、業務効率化をサポートします。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "prompt": ""
+}
